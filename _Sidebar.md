@@ -1,3 +1,3 @@
 1.[Home](https://github.com/BodenmillerGroup/histoCAT/wiki)
 
-+[<Get Started>](https://github.com/BodenmillerGroup/histoCAT/wiki/Getting-Started)
+2.[<Get Started>](https://github.com/BodenmillerGroup/histoCAT/wiki/Getting-Started)
