@@ -6,3 +6,5 @@ A detailed description on how to combine Ilastik and CellProfiler can be found o
 
 # CellProfiler Basic Pipeline
 ![Pipeline Overview](https://drive.google.com/uc?export=download&id=0B3vcSnVOw41leWFUejVKY0p4YXM)
+
+We are currently working on a detailed description.
