@@ -19,4 +19,11 @@ This module can be used to detect cell membrane
 ### [IdentifyTertiaryObjects](http://cellprofiler.org/manuals/current/IdentifyTertiaryObjects.html)
 This module can be used to detect cytoplasm by subtracting nuclei and membrane mask.
 
- 
+### [MaskObjects](http://cellprofiler.org/manuals/current/MaskObjects.html)
+This module extracts the selected mask. In our case, the cell outlines are extracted and converted to an object.
+
+### [ConvertObjectsToImage](http://cellprofiler.org/manuals/current/ConvertObjectsToImage.html)
+This module converts objects to an image. We use "uint16: Assigns each object a different number, from 1 to 65535 (the numbers that you can put in a 16-bit integer) and numbers all pixels in each object with the object's number. This format can be written out as a .mat or .tiff file if you want to process the label matrix image using another program."
+
+### [SaveImages](http://cellprofiler.org/manuals/current/SaveImages.html)
+This module saves the image as .tiff or .mat
