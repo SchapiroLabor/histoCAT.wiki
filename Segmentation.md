@@ -15,3 +15,8 @@ This module can be used to combine multiple membrane markers for improved segmen
 
 ### [IdentifySecondaryObjects](http://cellprofiler.org/manuals/current/IdentifySecondaryObjects.html)
 This module can be used to detect cell membrane
+
+### [IdentifyTertiaryObjects](http://cellprofiler.org/manuals/current/IdentifyTertiaryObjects.html)
+This module can be used to detect cytoplasm by subtracting nuclei and membrane mask.
+
+ 
