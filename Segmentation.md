@@ -4,7 +4,7 @@ Segmentation was performed using [Ilastik](http://ilastik.org) and [CellProfiler
 
 A detailed description on how to combine Ilastik and CellProfiler can be found on the [CellProfiler blog](https://blog.cellprofiler.org/2017/01/19/cellprofiler-ilastik-superpowered-segmentation/).
 
-An IMC specific segmentation pipeline developed by Vito Zanotelli can be found: [A flexible image segmentation pipeline for heterogneous multiplexed tissue images based on pixel classification](https://github.com/BodenmillerGroup/ImcSegmentationPipeline)
+An Imaging Mass Cytometry specific segmentation pipeline developed by Vito Zanotelli can be found: [A flexible image segmentation pipeline for heterogneous multiplexed tissue images based on pixel classification](https://github.com/BodenmillerGroup/ImcSegmentationPipeline)
 
 # [CellProfiler](http://cellprofiler.org) Basic Pipeline
 ![Pipeline Overview](https://drive.google.com/uc?export=download&id=0B3vcSnVOw41leWFUejVKY0p4YXM)
